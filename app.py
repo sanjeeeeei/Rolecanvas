@@ -388,6 +388,16 @@ def render_job_card(job, index):
 
 
 def page_search():
+    brand_col, text_col = st.columns([1, 8], vertical_alignment="center")
+
+with brand_col:
+    st.image("rolecanvas-logo.png", width=80)
+
+with text_col:
+    st.markdown("## RoleCanvas")
+    st.caption("Find jobs. Tailor your resume. Track your applications.")
+
+st.write("")
     st.header("🔎 Find jobs")
     app_id, app_key = get_adzuna_keys()
     if not app_id:
