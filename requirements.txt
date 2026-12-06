@@ -1,0 +1,6 @@
+streamlit>=1.39
+requests>=2.31
+fpdf2>=2.7.9
+streamlit
+requests
+fpdf2
