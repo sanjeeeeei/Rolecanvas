@@ -390,22 +390,21 @@ def render_job_card(job, index):
 def page_search():
     brand_col, text_col = st.columns([1, 8], vertical_alignment="center")
 
-with brand_col:
-    st.image("rolecanvas-logo.png", width=80)
+    with brand_col:
+        st.image("rolecanvas-logo.png", width=80)
 
-with text_col:
-    st.markdown("## RoleCanvas")
-    st.caption("Find jobs. Tailor your resume. Track your applications.")
+    with text_col:
+        st.markdown("## RoleCanvas")
+        st.caption("Find jobs. Tailor your resume. Track your applications.")
 
-st.write("")
+    st.write("")
     st.header("🔎 Find jobs")
+
     app_id, app_key = get_adzuna_keys()
     if not app_id:
         st.error(
-            "Adzuna API keys were not found. Create a file called `.streamlit/secrets.toml` "
-            "next to app.py with these two lines, then restart the app:\n\n"
-            "```toml\nADZUNA_APP_ID = \"your_app_id\"\nADZUNA_APP_KEY = \"your_app_key\"\n```\n"
-            "You can get free keys at https://developer.adzuna.com/."
+            "Adzuna API keys were not found. Create a file called "
+            "`.streamlit/secrets.toml` next to app.py with your Adzuna keys."
         )
 
     with st.form("search_form"):
